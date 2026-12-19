@@ -30,7 +30,7 @@ jobs:
       # The documentation lives with Catch3's source; /docs/ is made from its devel branch.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: Progmasoft/catch3
+          repository: Canonique/catch3
           ref: devel
           path: .catch3
           sparse-checkout: |

@@ -9,7 +9,7 @@
 > one's own tests usually asks nothing; giving Catch3 or a work built with it to others may call for a notice, the
 > source of Catch3 or a way to relink, depending on how Catch3 is linked (shared or static), how much of its headers a
 > work compiles in, and how the work is given. The license notes of the repository go through the cases
-> (https://github.com/Progmasoft/catch3/blob/devel/LICENSES/README.md#using-catch3-as-a-whole). Catch3 is not an
+> (https://github.com/Canonique/catch3/blob/devel/LICENSES/README.md#using-catch3-as-a-whole). Catch3 is not an
 > official Catch2 release and is not endorsed by Catch2's maintainers.
 
 Every release is at https://catch3.uk/releases/, newest first, with its full notes and its files on
@@ -59,7 +59,7 @@ notes of a release open at https://catch3.uk/releases/#v<version>.
 
 ## Source
 
-- [Repository](https://github.com/Progmasoft/catch3): source and issues; development happens on the devel branch.
+- [Repository](https://github.com/Canonique/catch3): source and issues; development happens on the devel branch.
 - [Progmasoft](https://progmasoft.com/llms.txt): the other projects of Progmasoft.
 
 ## Optional

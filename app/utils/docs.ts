@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 /** Where the documentation of Catch3 comes from: the docs folder of its source on devel. */
-export const docsSource = "https://github.com/Progmasoft/catch3/blob/devel/";
+export const docsSource = "https://github.com/Canonique/catch3/blob/devel/";
 
 /** The page of a document: Readme.md is /docs/ itself, release-notes.md is /docs/changelog/. */
 export function docSlug(fileName: string): string {

@@ -3,7 +3,7 @@
 
 # catch3.uk
 
-The site of [Catch3](https://github.com/Progmasoft/catch3), the C++17 test framework that keeps Catch2's way of
+The site of [Catch3](https://github.com/Canonique/catch3), the C++17 test framework that keeps Catch2's way of
 writing tests and adds property testing, snapshots and a runner of its own, at [catch3.uk](https://catch3.uk/).
 It is built with Nuxt 4, Nuxt Content and Nuxt i18n, in English, German, Russian and French.
 
@@ -71,7 +71,7 @@ Beside each archive are `<archive>.sha256sums`, `<archive>.b3sums` and `<archive
 ## Development
 
 The pages of `/docs/` are made from the `docs` folder of a checkout of
-[Progmasoft/catch3](https://github.com/Progmasoft/catch3), where the documentation lives with the source and keeps
+[Canonique/catch3](https://github.com/Canonique/catch3), where the documentation lives with the source and keeps
 its licenses; `tools/docs.mjs` copies it into `content/docs`, which is not committed. CI uses the devel branch.
 
 ```bash

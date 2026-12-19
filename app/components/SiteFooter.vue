@@ -42,10 +42,9 @@ const localePath = useLocalePath();
         </ul>
       </div>
       <div>
-        <h2>{{ t("footer.progmasoft") }}</h2>
+        <h2>{{ t("footer.canonique") }}</h2>
         <ul>
-          <li><a href="https://progmasoft.com/">progmasoft.com</a></li>
-          <li><a href="https://product.progmasoft.com/catch3">product.progmasoft.com</a></li>
+          <li><a href="https://github.com/Canonique">github.com/Canonique</a></li>
         </ul>
       </div>
     </div>
