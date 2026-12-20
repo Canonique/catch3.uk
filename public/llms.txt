@@ -13,7 +13,7 @@
 > official Catch2 release and is not endorsed by Catch2's maintainers.
 
 Every release is at https://catch3.uk/releases/, newest first, with its full notes and its files on
-storage.catch3.uk: the source as .tar.xz and .zip, each beside its .sha256sums, .b3sums and CycloneDX .cdx.json. The
+storage.canoniqueapis.com/catch3/: the source as .tar.xz and .zip, each beside its .sha256sums and CycloneDX .cdx.json. The
 notes of a release open at https://catch3.uk/releases/#v<version>.
 
 - Familiar tests: test cases, assertions, sections, matchers, generators, listeners and benchmarks keep working.

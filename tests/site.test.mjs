@@ -57,27 +57,27 @@ test("releases are ordered newest first, number by number", () => {
   assert.equal(newestFirst("1.2.3", "1.2.3"), 0);
 });
 
-test("the files of a release are on storage.catch3.uk, each with its sums and SBOM", () => {
+test("the files of a release are on Canonique Storage, each with its sums and SBOM", () => {
   const [tarXz, zip] = sourceFiles("0.4.0");
-  assert.equal(tarXz.url, "https://storage.catch3.uk/0.4.0/source/catch3-0.4.0.tar.xz");
-  assert.equal(zip.url, "https://storage.catch3.uk/0.4.0/source/catch3-0.4.0.zip");
+  assert.equal(tarXz.url, "https://storage.canoniqueapis.com/catch3/0.4.0/catch3-0.4.0.tar.xz");
+  assert.equal(zip.url, "https://storage.canoniqueapis.com/catch3/0.4.0/catch3-0.4.0.zip");
   assert.equal(tarXz.sha256, `${tarXz.url}.sha256sums`);
-  assert.equal(tarXz.blake3, `${tarXz.url}.b3sums`);
+  assert.equal("blake3" in tarXz, false);
   assert.equal(tarXz.sbom, `${tarXz.url}.cdx.json`);
   const command = commandFiles("1.0.0");
   assert.deepEqual(
     [...command.macos, ...command.windows].map((file) => file.url),
     [
-      "https://storage.catch3.uk/1.0.0/darwin/arm64/catch3-1.0.0-darwin-arm64.zip",
-      "https://storage.catch3.uk/1.0.0/darwin/x86_64/catch3-1.0.0-darwin-x86_64.zip",
-      "https://storage.catch3.uk/1.0.0/windows/x64/catch3-1.0.0-windows-x64.zip",
-      "https://storage.catch3.uk/1.0.0/windows/arm64/catch3-1.0.0-windows-arm64.zip",
+      "https://storage.canoniqueapis.com/catch3/1.0.0/catch3-1.0.0-darwin-arm64.tar.xz",
+      "https://storage.canoniqueapis.com/catch3/1.0.0/catch3-1.0.0-darwin-x86_64.tar.xz",
+      "https://storage.canoniqueapis.com/catch3/1.0.0/catch3-1.0.0-windows-x64.zip",
+      "https://storage.canoniqueapis.com/catch3/1.0.0/catch3-1.0.0-windows-arm64.zip",
     ],
   );
   assert.deepEqual(installerUrls("1.0.0"), {
-    zsh: "https://storage.catch3.uk/1.0.0/darwin/install.zsh",
-    powershell: "https://storage.catch3.uk/1.0.0/windows/Install-Catch3.ps1",
-    cmd: "https://storage.catch3.uk/1.0.0/windows/install.cmd",
+    sh: "https://sh.catch3.uk/posix/catch3/1.0.0/install.sh",
+    powershell: "https://sh.catch3.uk/powershell/catch3/1.0.0/Install-Catch3.ps1",
+    cmd: "https://sh.catch3.uk/cmd/catch3/1.0.0/install.cmd",
   });
   assert.equal(releaseAnchor("0.4.0"), "v0.4.0");
   assert.equal(majorMinor("0.4.0"), "0.4");

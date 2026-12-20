@@ -15,7 +15,7 @@ export default defineContentConfig({
         date: z.string(),
         tag: z.string(),
         summary: z.string(),
-        // Whether the release has the catch3 command, with its archives on storage.catch3.uk.
+        // Whether the release has the catch3 command, with its archives on Canonique Storage.
         command: z.boolean().default(false),
       }),
     }),
