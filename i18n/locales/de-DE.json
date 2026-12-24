@@ -110,8 +110,8 @@
     "files": {
       "sourceTarXz": "Quellcode (.tar.xz)",
       "sourceZip": "Quellcode (.zip)",
-      "macosArm64": "macOS Apple Silicon (.zip)",
-      "macosX86_64": "macOS Intel (.zip)",
+      "macosArm64": "macOS Apple Silicon (.tar.xz)",
+      "macosX86_64": "macOS Intel (.tar.xz)",
       "windowsX64": "Windows x64 (.zip)",
       "windowsArm64": "Windows ARM64 (.zip)"
     }
