@@ -15,6 +15,6 @@ coverage/
 test-results/
 playwright-report/
 
-# The documentation, copied from Progmasoft/catch3 by tools/docs.mjs before a build.
+# The documentation, copied from Canonique/catch3 by tools/docs.mjs before a build.
 content/docs/
 .catch3/

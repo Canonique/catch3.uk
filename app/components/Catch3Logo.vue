@@ -1,7 +1,7 @@
 <!-- SPDX-FileCopyrightText: 2026 Progmasoft <support@progmasoft.com> -->
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 
-<!-- The Catch3 logo of Progmasoft/catch3 (data/artwork/catch3-logo-full.svg): the black parts take the
+<!-- The Catch3 logo of Canonique/catch3 (data/artwork/catch3-logo-full.svg): the black parts take the
      text colour, so the logo reads on light and dark grounds; the ball and the 3 stay red. -->
 <template>
   <svg viewBox="0 0 132.82083 64.029167" role="img" aria-label="Catch3">

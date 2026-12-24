@@ -5,8 +5,8 @@
 export const siteUrl = "https://catch3.uk";
 
 /** The source of Catch3 and of this site. */
-export const repository = "https://github.com/Progmasoft/catch3";
-export const siteRepository = "https://github.com/Progmasoft/catch3.uk";
+export const repository = "https://github.com/Canonique/catch3";
+export const siteRepository = "https://github.com/Canonique/catch3.uk";
 
 /** The documentation of Catch3: the pages /docs/ makes from the docs folder of its source. */
 export const docs = "/docs/";
