@@ -98,7 +98,6 @@ function fileName(file: ReleaseFile) {
                   </a>
                   <span class="sums">
                     <a :href="file.sha256" :aria-label="`SHA-256 · ${fileName(file)}`">SHA-256</a>
-                    <a :href="file.blake3" :aria-label="`BLAKE3 · ${fileName(file)}`">BLAKE3</a>
                     <a :href="file.sbom" :aria-label="`CycloneDX · ${fileName(file)}`">CycloneDX</a>
                   </span>
                 </li>
@@ -116,14 +115,13 @@ function fileName(file: ReleaseFile) {
                         <a :href="file.sha256" :aria-label="`SHA-256 · ${fileName(file)}`"
                           >SHA-256</a
                         >
-                        <a :href="file.blake3" :aria-label="`BLAKE3 · ${fileName(file)}`">BLAKE3</a>
                         <a :href="file.sbom" :aria-label="`CycloneDX · ${fileName(file)}`"
                           >CycloneDX</a
                         >
                       </span>
                     </li>
                     <li v-if="system === 'macos'">
-                      <a :href="installerUrls(release.version).zsh" class="file">install.zsh</a>
+                      <a :href="installerUrls(release.version).sh" class="file">install.sh</a>
                     </li>
                     <template v-else>
                       <li>

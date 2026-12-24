@@ -45,15 +45,21 @@ onMounted(() => {
   if (found) void router.replace({ query: { ...route.query, os: found } });
 });
 
-const storage = "https://storage.catch3.uk/<version>";
-
 const repositories = [
-  { host: "apt.progmasoft.com", manager: "APT", systems: "Debian, Ubuntu" },
-  { host: "dnf.progmasoft.com", manager: "DNF", systems: "Fedora, RHEL, AlmaLinux, Rocky Linux" },
-  { host: "zypp.progmasoft.com", manager: "Zypper", systems: "openSUSE, SUSE Linux Enterprise" },
-  { host: "pacman.progmasoft.com", manager: "pacman", systems: "Arch Linux" },
-  { host: "nix.progmasoft.com/flakes", manager: "Nix", systems: "NixOS, Nix: flakes (Git)" },
-  { host: "nix.progmasoft.com/cache", manager: "Nix", systems: "NixOS, Nix: binary cache" },
+  { host: "apt.canoniqueapis.com", manager: "APT", systems: "Debian, Ubuntu" },
+  {
+    host: "dnf.canoniqueapis.com",
+    manager: "DNF",
+    systems: "Fedora, RHEL, AlmaLinux, Rocky Linux",
+  },
+  {
+    host: "zypper.canoniqueapis.com",
+    manager: "Zypper",
+    systems: "openSUSE, SUSE Linux Enterprise",
+  },
+  { host: "pacman.canoniqueapis.com", manager: "pacman", systems: "Arch Linux" },
+  { host: "nix.canoniqueapis.com/flakes", manager: "Nix", systems: "NixOS, Nix: flakes (Git)" },
+  { host: "nix.canoniqueapis.com/cache", manager: "Nix", systems: "NixOS, Nix: binary cache" },
 ];
 
 const options = {
@@ -132,19 +138,22 @@ const options = {
           <h3>{{ t("download.scriptTitle") }}</h3>
           <template v-if="system === 'macos'">
             <p>{{ t("download.macosRun") }}</p>
-            <pre class="code" dir="ltr"><code>curl -fsSLO {{ storage }}/darwin/install.zsh
-zsh install.zsh</code></pre>
+            <pre
+              class="code"
+              dir="ltr"
+            ><code>curl -fsSL --proto '=https' --tlsv1.2 https://sh.catch3.uk/posix/catch3/install.sh | sh</code></pre>
           </template>
           <template v-else>
             <p>{{ t("download.windowsPowerShell") }}</p>
             <pre
               class="code"
               dir="ltr"
-            ><code>Invoke-WebRequest {{ storage }}/windows/Install-Catch3.ps1 -OutFile Install-Catch3.ps1
-./Install-Catch3.ps1</code></pre>
+            ><code>irm https://sh.catch3.uk/powershell/catch3/Install-Catch3.ps1 | iex</code></pre>
             <p>{{ t("download.windowsCmd") }}</p>
-            <pre class="code" dir="ltr"><code>curl -fsSLO {{ storage }}/windows/install.cmd
-install.cmd</code></pre>
+            <pre
+              class="code"
+              dir="ltr"
+            ><code>curl.exe -fsSL --proto "=https" --tlsv1.2 https://sh.catch3.uk/cmd/catch3/install.cmd -o "%TEMP%\catch3-install.cmd" &amp;&amp; cmd.exe /D /C "%TEMP%\catch3-install.cmd" &amp; del /f /q "%TEMP%\catch3-install.cmd"</code></pre>
           </template>
         </div>
 
@@ -169,7 +178,7 @@ install.cmd</code></pre>
               </tbody>
             </table>
           </div>
-          <p v-if="system === 'macos'" class="small">{{ t("download.caseZsh") }}</p>
+          <p v-if="system === 'macos'" class="small">{{ t("download.caseSh") }}</p>
           <template v-else>
             <p class="small">{{ t("download.casePowerShell") }}</p>
             <p class="small">{{ t("download.caseCmd") }}</p>

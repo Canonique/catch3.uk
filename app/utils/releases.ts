@@ -11,8 +11,11 @@ export interface Release {
   command: boolean;
 }
 
-/** Where the files of every release are. */
-export const storage = "https://storage.catch3.uk";
+/** Where the files of every release are: Canonique Storage, one folder per version. */
+export const storage = "https://storage.canoniqueapis.com/catch3";
+
+/** Where the install scripts are, each release's under its version. */
+export const scripts = "https://sh.catch3.uk";
 
 /**
  * Orders two versions newest first. Each number is compared as a number, and a version with
@@ -28,13 +31,12 @@ export function newestFirst(a: string, b: string): number {
   return 0;
 }
 
-/** A file of a release: the archive, and beside it its SHA-256, BLAKE3 and CycloneDX files. */
+/** A file of a release: the archive, and beside it its SHA-256 and CycloneDX files. */
 export interface ReleaseFile {
   /** The key of its label among the messages, under releases.files. */
   label: string;
   url: string;
   sha256: string;
-  blake3: string;
   sbom: string;
 }
 
@@ -43,14 +45,13 @@ function file(label: string, url: string): ReleaseFile {
     label,
     url,
     sha256: `${url}.sha256sums`,
-    blake3: `${url}.b3sums`,
     sbom: `${url}.cdx.json`,
   };
 }
 
 /** The source archives of a release. */
 export function sourceFiles(version: string): ReleaseFile[] {
-  const base = `${storage}/${version}/source/catch3-${version}`;
+  const base = `${storage}/${version}/catch3-${version}`;
   return [file("sourceTarXz", `${base}.tar.xz`), file("sourceZip", `${base}.zip`)];
 }
 
@@ -59,23 +60,22 @@ export function commandFiles(version: string): { macos: ReleaseFile[]; windows: 
   const base = `${storage}/${version}`;
   return {
     macos: [
-      file("macosArm64", `${base}/darwin/arm64/catch3-${version}-darwin-arm64.zip`),
-      file("macosX86_64", `${base}/darwin/x86_64/catch3-${version}-darwin-x86_64.zip`),
+      file("macosArm64", `${base}/catch3-${version}-darwin-arm64.tar.xz`),
+      file("macosX86_64", `${base}/catch3-${version}-darwin-x86_64.tar.xz`),
     ],
     windows: [
-      file("windowsX64", `${base}/windows/x64/catch3-${version}-windows-x64.zip`),
-      file("windowsArm64", `${base}/windows/arm64/catch3-${version}-windows-arm64.zip`),
+      file("windowsX64", `${base}/catch3-${version}-windows-x64.zip`),
+      file("windowsArm64", `${base}/catch3-${version}-windows-arm64.zip`),
     ],
   };
 }
 
 /** The installers of the catch3 command of a release. */
 export function installerUrls(version: string) {
-  const base = `${storage}/${version}`;
   return {
-    zsh: `${base}/darwin/install.zsh`,
-    powershell: `${base}/windows/Install-Catch3.ps1`,
-    cmd: `${base}/windows/install.cmd`,
+    sh: `${scripts}/posix/catch3/${version}/install.sh`,
+    powershell: `${scripts}/powershell/catch3/${version}/Install-Catch3.ps1`,
+    cmd: `${scripts}/cmd/catch3/${version}/install.cmd`,
   };
 }
 

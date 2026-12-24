@@ -16,7 +16,7 @@ It is built with Nuxt 4, Nuxt Content and Nuxt i18n, in English, German, Russian
 | `catch3.uk/download?os=macos`, `?os=windows`, `?os=linux` | how to install Catch3 on that system                             |
 | `catch3.uk/releases/`                                     | every release with its notes and files                           |
 | `catch3.uk/docs/`, `catch3.uk/docs/<page>/`               | the documentation of Catch3; `/docs/changelog/` its changelog    |
-| `storage.catch3.uk/<version>/…`                           | the installers of each release                                   |
+| `sh.catch3.uk/…`                                          | the install scripts of each release                              |
 | `survey.catch3.uk`                                        | the user survey, a Nitro server of its own                       |
 
 ## Installing Catch3
@@ -26,47 +26,50 @@ and imports the results of other test frameworks. The command links the C++ stan
 
 | System  | With                                                 | Requires                    |
 | ------- | ---------------------------------------------------- | --------------------------- |
-| Linux   | the Linux package repositories of Progmasoft (below) | glibc 2.28 or later         |
-| macOS   | `install.zsh`                                        | macOS 13 or later           |
+| Linux   | the Canonique Linux Repositories (below)             | glibc 2.28 or later         |
+| macOS   | `install.sh`                                         | macOS 13 or later           |
 | Windows | `Install-Catch3.ps1` (PowerShell 7) or `install.cmd` | Windows 10 or later, 64-bit |
 
 A script downloads the archive of its system and processor with curl, together with its `.sha256sums` file, and
-checks the archive against it; when the system has `b3sum`, it also downloads the `.b3sums` file and checks that.
-A mismatch stops it before anything is extracted. It then extracts the archive into a temporary directory and
+checks the archive against it. A mismatch stops it before anything is extracted. It then extracts the archive into a temporary directory and
 installs from there. Without arguments it installs for the current user.
 
-|                          | `install.zsh`                         | `Install-Catch3.ps1`                     | `install.cmd`                                           |
+|                          | `install.sh`                          | `Install-Catch3.ps1`                     | `install.cmd`                                           |
 | ------------------------ | ------------------------------------- | ---------------------------------------- | ------------------------------------------------------- |
 | for every user           | `-g`                                  | `-Global`                                | `/global`                                               |
 | language of the messages | `-l en-us`, `de-de`, `ru-ru`, `fr-fr` | `-Language EnUs`, `DeDe`, `RuRu`, `FrFr` | `/langenus` or `/lang:enus`, and `dede`, `ruru`, `frfr` |
 | help                     | `-h`                                  | `-Help`                                  | `/?`, `/HELP`                                           |
 | upper and lower case     | told apart                            | not told apart                           | told apart, but `/HELP` in any case                     |
 
-### The Linux package repositories of Progmasoft
+### The Canonique Linux Repositories
 
-| Package manager | Repository                                                                                                |
-| --------------- | --------------------------------------------------------------------------------------------------------- |
-| APT             | `apt.progmasoft.com`                                                                                      |
-| DNF             | `dnf.progmasoft.com`                                                                                      |
-| Zypper          | `zypp.progmasoft.com`                                                                                     |
-| Nix             | `nix.progmasoft.com/flakes`, a Git repository of flakes, and `nix.progmasoft.com/cache`, its binary cache |
-| pacman          | `pacman.progmasoft.com`                                                                                   |
+| Package manager | Repository                                                                                                      |
+| --------------- | --------------------------------------------------------------------------------------------------------------- |
+| APT             | `apt.canoniqueapis.com`                                                                                         |
+| DNF             | `dnf.canoniqueapis.com`                                                                                         |
+| Zypper          | `zypper.canoniqueapis.com`                                                                                      |
+| Nix             | `nix.canoniqueapis.com/flakes`, a Git repository of flakes, and `nix.canoniqueapis.com/cache`, its binary cache |
+| pacman          | `pacman.canoniqueapis.com`                                                                                      |
 
-### storage.catch3.uk
+### Canonique Storage and sh.catch3.uk
+
+The files of every release are on Canonique Storage, at `storage.canoniqueapis.com/catch3/<version>/`:
 
 ```text
-<version>/darwin/arm64/catch3-<version>-darwin-arm64.zip
-<version>/darwin/x86_64/catch3-<version>-darwin-x86_64.zip
-<version>/darwin/install.zsh
-<version>/windows/arm64/catch3-<version>-windows-arm64.zip
-<version>/windows/x64/catch3-<version>-windows-x64.zip
-<version>/windows/Install-Catch3.ps1
-<version>/windows/install.cmd
-<version>/doxygen/catch3_doxygen-<version>.zip
-<version>/doxygen/catch3_doxygen-<version>.tar.xz
+catch3-<version>.tar.xz
+catch3-<version>.zip
+catch3-<version>-darwin-arm64.tar.xz
+catch3-<version>-darwin-x86_64.tar.xz
+catch3-<version>-windows-arm64.zip
+catch3-<version>-windows-x64.zip
+catch3_doxygen-<version>.tar.xz
+SHA256SUMS
 ```
 
-Beside each archive are `<archive>.sha256sums`, `<archive>.b3sums` and `<archive>.cdx.json`, its CycloneDX SBOM.
+Beside each archive are `<archive>.sha256sums` and `<archive>.cdx.json`, its CycloneDX SBOM. The install scripts are
+on `sh.catch3.uk`: `/posix/catch3/install.sh`, `/powershell/catch3/Install-Catch3.ps1` and `/cmd/catch3/install.cmd`
+lead to the latest release's, and `/<kind>/catch3/<version>/…` holds each release's own. The old addresses on
+`storage.catch3.uk` answer `301` to the new ones.
 
 ## Development
 

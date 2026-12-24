@@ -145,7 +145,7 @@ test("every release has a version, a date, its notes and its source files", asyn
     expect(row.date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(Number.isNaN(Date.parse(`${row.date}T00:00:00Z`))).toBe(false);
     expect(row.notes.length).toBeGreaterThan(40);
-    const base = `https://storage.catch3.uk/${row.version}/source/catch3-${row.version}`;
+    const base = `https://storage.canoniqueapis.com/catch3/${row.version}/catch3-${row.version}`;
     expect(row.files).toEqual([`${base}.tar.xz`, `${base}.zip`]);
   }
 });
