@@ -26,12 +26,18 @@ notes of a release open at https://catch3.uk/releases/#v<version>.
   to a smaller counterexample.
 - Assertions beside Catch2's: `CHECK_EQ`, `REQUIRE_NE` and the other comparisons, which show both values, and death
   tests (`CATCH3_CHECK_DEATH`, `CATCH3_CHECK_EXIT`), which run a statement in a child process.
-- Mocks of virtual interfaces and of free functions behind a seam, checking call counts, arguments and order.
-- Text snapshots in files the test chooses, and a public result model with a deterministic JUnit XML writer.
+- Mocks of virtual interfaces and of free functions behind a seam, checking call counts, arguments and order, with
+  default actions, nice and strict mocks, and argument matchers that combine (`AllOf`, `AnyOf`, `Not`).
+- Snapshots of text, and of JSON, XML and binary data compared by structure; approval and golden master testing, where
+  `--approve` accepts reviewed output; and a public result model with a deterministic JUnit XML writer.
+- A test environment: `IsolatedFilesystem`, a temporary directory whose own operations refuse paths that lead out of it
+  (it does not confine the rest of the test); fixtures with set-up and tear-down that may fail and know whether the test
+  did; and `VirtualClock`, whose time only the test moves.
 - Builds: Bazel is the main build; CMake, Meson and Xmake project files are kept beside it, and the Premake build is
   deprecated (not tested, no new APIs). An installed
   Catch3 is found with `find_package(Catch3 CONFIG REQUIRED)` and linked as `Catch3::Catch3` or
-  `Catch3::Catch3WithMain`; headers are included as `<Progmasoft/Catch3/...>`.
+  `Catch3::Catch3WithMain`; headers are included as `<Progmasoft/Catch3/...>`, those of new
+  features as `<Canonique/Catch3/...>`.
 - The `catch3` command reads test results and reports them, imports the results of other frameworks and runs test
   binaries. It is not in the published releases; its installers are described at
   https://catch3.uk/download.
