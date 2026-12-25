@@ -1,9 +1,10 @@
 # Catch3
 
-> Catch3 is a C++17 test framework by Progmasoft. It keeps the test cases, assertions and sections written for Catch2,
-> and adds a runner of its own, property tests, mocks, snapshots and structured results. It is a compiled library;
-> its headers work in C++17 and later. Files that come from Catch2 keep the Boost Software License 1.0; files
-> Progmasoft writes are under the GNU LGPL, version 3 or later, from Catch3 0.5.0 on (earlier releases: MPL-2.0 with
+> Catch3 is a C++17 test framework by Canonique. It began as a fork of Catch2 3.16.1; it keeps the test macros and
+> the `Catch::` names without guaranteeing compatibility with Catch2 (the release notes list every difference), and adds
+> a runner of its own, property tests, mocks, snapshots and structured results. It is a compiled library;
+> its headers work in C++17 and later. Files that come from Catch2 keep the Boost Software License 1.0; Catch3's
+> own files, by Progmasoft and Canonique, are under the GNU LGPL, version 3 or later, from Catch3 0.5.0 on (earlier releases: MPL-2.0 with
 > the Progmasoft Linking Exception). Catch3 as a whole is therefore not under the Boost license alone, and its Boost
 > files do not lift the LGPL of the others. Whether the LGPL asks anything, and what, depends on the case: running
 > one's own tests usually asks nothing; giving Catch3 or a work built with it to others may call for a notice, the
@@ -16,7 +17,9 @@ Every release is at https://catch3.uk/releases/, newest first, with its full not
 storage.canoniqueapis.com/catch3/: the source as .tar.xz and .zip, each beside its .sha256sums and CycloneDX .cdx.json. The
 notes of a release open at https://catch3.uk/releases/#v<version>.
 
-- Familiar tests: test cases, assertions, sections, matchers, generators, listeners and benchmarks keep working.
+- Familiar tests: the macros for test cases, sections, assertions and benchmarks stay the familiar ones, and matchers,
+  generators and listeners keep their `Catch::` names, without a Catch2 compatibility guarantee; every difference is
+  listed in the release notes.
 - The runner: tests run in parallel worker processes, a crash or a hang ends one test and not the run, failures are
   retried to tell flaky and order-dependent tests apart, flaky tests go to quarantine, a history drives time limits,
   ordering, incremental runs and replay, and reports come out as console, JUnit, JSON and traces. It imports the
@@ -66,7 +69,7 @@ notes of a release open at https://catch3.uk/releases/#v<version>.
 ## Source
 
 - [Repository](https://github.com/Canonique/catch3): source and issues; development happens on the devel branch.
-- [Progmasoft](https://progmasoft.com/llms.txt): the other projects of Progmasoft.
+- [Canonique](https://github.com/Canonique): the other projects of Canonique.
 
 ## Optional
 

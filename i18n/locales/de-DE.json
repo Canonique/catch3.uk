@@ -14,19 +14,19 @@
   },
   "home": {
     "title": "Catch3: C++-Tests über Assertions hinaus",
-    "description": "Catch3 behält die Tests, die Sie für Catch2 schreiben, und ergänzt einen eigenen Runner, Property-Tests, Mocks, Snapshots und strukturierte Ergebnisse. C++17.",
+    "description": "Catch3 begann als Fork von Catch2 3.16.1. Es behält die Test-Makros und Catch::-Namen ohne Kompatibilitätsgarantie zu Catch2 und ergänzt einen eigenen Runner, Property-Tests, Mocks, Snapshots und strukturierte Ergebnisse. C++17.",
     "eyebrow": "Ein Testframework für C++17",
     "headline": "C++-Tests über Assertions hinaus.",
-    "lede": "Catch3 behält die Testfälle, Assertions und Sections, die Sie für Catch2 schreiben, und ergänzt einen eigenen Runner, Property-Tests, Mocks, Snapshots und strukturierte Ergebnisse.",
+    "lede": "Catch3 begann als Fork von Catch2 3.16.1. Es behält die Test-Makros und Catch::-Namen ohne Kompatibilitätsgarantie zu Catch2 und ergänzt einen eigenen Runner, Property-Tests, Mocks, Snapshots und strukturierte Ergebnisse.",
     "download": "Herunterladen",
     "docs": "Dokumentation lesen",
     "field": "Ein Feld von Tests in Perspektive: Eine Welle färbt sie grün, einer wird rot, wird gefangen und wird grün.",
     "featuresTitle": "Was Catch3 ergänzt",
-    "featuresLede": "Alles, was Catch2-Tests tun, funktioniert weiter. Was Catch3 ergänzt, steht daneben, in eigenen Headern und einer eigenen Bibliothek.",
+    "featuresLede": "Catch3 behält die Test-Makros und Catch::-Namen aus Catch2 3.16.1 ohne Kompatibilitätsversprechen; jeder Unterschied steht in den Versionshinweisen. Was Catch3 ergänzt, steht daneben, in eigenen Headern und einer eigenen Bibliothek.",
     "features": {
       "authoring": {
         "title": "Vertraute Tests",
-        "text": "Testfälle, Assertions, Sections, Matcher, Generatoren, Listener und Benchmarks funktionieren unverändert. Vergleiche im Stil von CHECK_EQ und Death-Tests kommen hinzu."
+        "text": "Die Makros für Testfälle, Sections, Assertions und Benchmarks bleiben die vertrauten, und Matcher, Generatoren und Listener behalten ihre Catch::-Namen, ohne Kompatibilitätsgarantie zu Catch2. Vergleiche im Stil von CHECK_EQ und Death-Tests kommen hinzu."
       },
       "runner": {
         "title": "Ein eigener Runner",
@@ -54,7 +54,7 @@
     "buildsTitle": "Baut mit dem, was Sie nutzen",
     "buildsText": "Bazel ist der Haupt-Build. Projektdateien für CMake, Meson und Xmake werden daneben gepflegt, der Premake-Build ist veraltet, und ein installiertes Catch3 wird mit find_package oder pkg-config gefunden.",
     "licenseTitle": "Freie Software",
-    "licenseText": "Dateien aus Catch2 behalten die Boost Software License 1.0; Dateien, die Progmasoft schreibt, stehen ab Catch3 0.5.0 unter der GNU LGPL, Version 3 oder später (frühere Versionen behalten die MPL-2.0 mit der Progmasoft Linking Exception). Catch3 als Ganzes steht daher nicht allein unter der Boost-Lizenz, und seine Boost-Dateien heben die LGPL der übrigen nicht auf. Ob und was die LGPL von Ihnen verlangt, hängt vom Fall ab: Eigene Tests auszuführen verlangt meist nichts; wer Catch3 oder ein damit gebautes Werk an andere weitergibt, muss je nach Art des Linkens und der Weitergabe unter Umständen etwa einen Hinweis, den Quellcode von Catch3 oder eine Möglichkeit zum Neulinken bereitstellen. Die Lizenzhinweise im Repository gehen die Fälle durch. Catch3 ist keine offizielle Catch2-Version und wird von den Catch2-Maintainern nicht unterstützt.",
+    "licenseText": "Dateien aus Catch2 behalten die Boost Software License 1.0; Catch3s eigene Dateien, von Progmasoft und Canonique, stehen ab Catch3 0.5.0 unter der GNU LGPL, Version 3 oder später (frühere Versionen behalten die MPL-2.0 mit der Progmasoft Linking Exception). Catch3 als Ganzes steht daher nicht allein unter der Boost-Lizenz, und seine Boost-Dateien heben die LGPL der übrigen nicht auf. Ob und was die LGPL von Ihnen verlangt, hängt vom Fall ab: Eigene Tests auszuführen verlangt meist nichts; wer Catch3 oder ein damit gebautes Werk an andere weitergibt, muss je nach Art des Linkens und der Weitergabe unter Umständen etwa einen Hinweis, den Quellcode von Catch3 oder eine Möglichkeit zum Neulinken bereitstellen. Die Lizenzhinweise im Repository gehen die Fälle durch. Catch3 ist keine offizielle Catch2-Version und wird von den Catch2-Maintainern nicht unterstützt.",
     "ctaTitle": "Mit Catch3 beginnen",
     "ctaText": "Laden Sie die Bibliothek herunter, lesen Sie, wie ein Catch2-Projekt umzieht, und führen Sie Ihre erste Property aus.",
     "releases": "Alle Versionen"
@@ -117,7 +117,7 @@
     }
   },
   "footer": {
-    "summary": "Ein Testframework für C++17 von Progmasoft.",
+    "summary": "Ein Testframework für C++17 von Canonique.",
     "project": "Projekt",
     "source": "Quellcode",
     "issues": "Issues",
