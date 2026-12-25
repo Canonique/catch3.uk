@@ -14,19 +14,19 @@
   },
   "home": {
     "title": "Catch3: C++ testing beyond assertions",
-    "description": "Catch3 keeps the tests you write for Catch2 and adds a runner of its own, property tests, mocks, snapshots and structured results. C++17.",
+    "description": "Catch3 began as a fork of Catch2 3.16.1. It keeps the test macros and Catch:: names without promising Catch2 compatibility, and adds a runner, property tests, mocks, snapshots and structured results. C++17.",
     "eyebrow": "A C++17 test framework",
     "headline": "C++ testing beyond assertions.",
-    "lede": "Catch3 keeps the test cases, assertions and sections you write for Catch2, and adds a runner of its own, property tests, mocks, snapshots and structured results.",
+    "lede": "Catch3 began as a fork of Catch2 3.16.1. It keeps the test macros and Catch:: names without guaranteeing Catch2 compatibility, and adds a runner of its own, property tests, mocks, snapshots and structured results.",
     "download": "Download",
     "docs": "Read the documentation",
     "field": "A field of tests in perspective: a wave turns them green, one turns red, is caught and turns green.",
     "featuresTitle": "What Catch3 adds",
-    "featuresLede": "Everything Catch2 tests do keeps working. What Catch3 adds is beside it, in its own headers and its own library.",
+    "featuresLede": "Catch3 keeps the test macros and Catch:: names from Catch2 3.16.1 without promising Catch2 compatibility; the release notes list every difference. What Catch3 adds is beside it, in its own headers and library.",
     "features": {
       "authoring": {
         "title": "Familiar tests",
-        "text": "Test cases, assertions, sections, matchers, generators, listeners and benchmarks keep working unchanged. CHECK_EQ-style comparisons and death tests come beside them."
+        "text": "Test cases, assertions, sections, matchers, generators, listeners and benchmarks keep the familiar Catch:: names, without a Catch2 compatibility guarantee. CHECK_EQ-style comparisons and death tests come beside them."
       },
       "runner": {
         "title": "A runner of its own",

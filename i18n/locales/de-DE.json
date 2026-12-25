@@ -14,19 +14,19 @@
   },
   "home": {
     "title": "Catch3: C++-Tests über Assertions hinaus",
-    "description": "Catch3 behält die Tests, die Sie für Catch2 schreiben, und ergänzt einen eigenen Runner, Property-Tests, Mocks, Snapshots und strukturierte Ergebnisse. C++17.",
+    "description": "Catch3 begann als Fork von Catch2 3.16.1. Es behält die Test-Makros und Catch::-Namen ohne Kompatibilitätsgarantie zu Catch2 und ergänzt einen eigenen Runner, Property-Tests, Mocks, Snapshots und strukturierte Ergebnisse. C++17.",
     "eyebrow": "Ein Testframework für C++17",
     "headline": "C++-Tests über Assertions hinaus.",
-    "lede": "Catch3 behält die Testfälle, Assertions und Sections, die Sie für Catch2 schreiben, und ergänzt einen eigenen Runner, Property-Tests, Mocks, Snapshots und strukturierte Ergebnisse.",
+    "lede": "Catch3 begann als Fork von Catch2 3.16.1. Es behält die Test-Makros und Catch::-Namen ohne Kompatibilitätsgarantie zu Catch2 und ergänzt einen eigenen Runner, Property-Tests, Mocks, Snapshots und strukturierte Ergebnisse.",
     "download": "Herunterladen",
     "docs": "Dokumentation lesen",
     "field": "Ein Feld von Tests in Perspektive: Eine Welle färbt sie grün, einer wird rot, wird gefangen und wird grün.",
     "featuresTitle": "Was Catch3 ergänzt",
-    "featuresLede": "Alles, was Catch2-Tests tun, funktioniert weiter. Was Catch3 ergänzt, steht daneben, in eigenen Headern und einer eigenen Bibliothek.",
+    "featuresLede": "Catch3 behält die Test-Makros und Catch::-Namen aus Catch2 3.16.1 ohne Kompatibilitätsversprechen; jeder Unterschied steht in den Versionshinweisen. Was Catch3 ergänzt, steht daneben, in eigenen Headern und einer eigenen Bibliothek.",
     "features": {
       "authoring": {
         "title": "Vertraute Tests",
-        "text": "Testfälle, Assertions, Sections, Matcher, Generatoren, Listener und Benchmarks funktionieren unverändert. Vergleiche im Stil von CHECK_EQ und Death-Tests kommen hinzu."
+        "text": "Testfälle, Assertions, Sections, Matcher, Generatoren, Listener und Benchmarks behalten die vertrauten Catch::-Namen, ohne Kompatibilitätsgarantie zu Catch2. Vergleiche im Stil von CHECK_EQ und Death-Tests kommen hinzu."
       },
       "runner": {
         "title": "Ein eigener Runner",

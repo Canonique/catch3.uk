@@ -14,19 +14,19 @@
   },
   "home": {
     "title": "Catch3 : des tests C++ au-delà des assertions",
-    "description": "Catch3 garde les tests que vous écrivez pour Catch2 et ajoute son propre exécuteur, des tests de propriétés, des mocks, des instantanés et des résultats structurés. C++17.",
+    "description": "Catch3 a commencé comme un fork de Catch2 3.16.1. Il garde les macros de test et les noms Catch:: sans garantir la compatibilité avec Catch2, et ajoute son propre exécuteur, des tests de propriétés, des mocks, des instantanés et des résultats structurés. C++17.",
     "eyebrow": "Un framework de test pour C++17",
     "headline": "Des tests C++ au-delà des assertions.",
-    "lede": "Catch3 garde les cas de test, les assertions et les sections que vous écrivez pour Catch2, et ajoute son propre exécuteur, des tests de propriétés, des mocks, des instantanés et des résultats structurés.",
+    "lede": "Catch3 a commencé comme un fork de Catch2 3.16.1. Il garde les macros de test et les noms Catch:: sans garantir la compatibilité avec Catch2, et ajoute son propre exécuteur, des tests de propriétés, des mocks, des instantanés et des résultats structurés.",
     "download": "Télécharger",
     "docs": "Lire la documentation",
     "field": "Un champ de tests en perspective : une vague les rend verts, l'un devient rouge, est attrapé et redevient vert.",
     "featuresTitle": "Ce qu'apporte Catch3",
-    "featuresLede": "Tout ce que font les tests Catch2 continue de fonctionner. Ce qu'apporte Catch3 se trouve à côté, dans ses propres en-têtes et sa propre bibliothèque.",
+    "featuresLede": "Catch3 garde les macros de test et les noms Catch:: de Catch2 3.16.1 sans promettre la compatibilité ; les notes de version listent chaque différence. Ce qu'apporte Catch3 se trouve à côté, dans ses propres en-têtes et sa propre bibliothèque.",
     "features": {
       "authoring": {
         "title": "Des tests familiers",
-        "text": "Cas de test, assertions, sections, matchers, générateurs, listeners et benchmarks fonctionnent sans changement. Les comparaisons à la manière de CHECK_EQ et les tests de mort s'y ajoutent."
+        "text": "Cas de test, assertions, sections, matchers, générateurs, listeners et benchmarks gardent les noms familiers de Catch::, sans garantie de compatibilité avec Catch2. Les comparaisons à la manière de CHECK_EQ et les tests de mort s'y ajoutent."
       },
       "runner": {
         "title": "Un exécuteur à lui",
