@@ -26,7 +26,7 @@
     "features": {
       "authoring": {
         "title": "Familiar tests",
-        "text": "Test cases, assertions, sections, matchers, generators, listeners and benchmarks keep the familiar Catch:: names, without a Catch2 compatibility guarantee. CHECK_EQ-style comparisons and death tests come beside them."
+        "text": "The macros for test cases, sections, assertions and benchmarks stay the familiar ones, and matchers, generators and listeners keep their Catch:: names, without a Catch2 compatibility guarantee. CHECK_EQ-style comparisons and death tests come beside them."
       },
       "runner": {
         "title": "A runner of its own",
@@ -54,7 +54,7 @@
     "buildsTitle": "Builds with what you use",
     "buildsText": "Bazel is the main build. CMake, Meson and Xmake project files are kept beside it, the Premake build is deprecated, and an installed Catch3 is found with find_package or pkg-config.",
     "licenseTitle": "Free software",
-    "licenseText": "Files that come from Catch2 keep the Boost Software License 1.0; files Progmasoft writes are under the GNU LGPL, version 3 or later, from Catch3 0.5.0 on (earlier releases keep the MPL-2.0 with the Progmasoft Linking Exception). Catch3 as a whole is therefore not under the Boost license alone, and its Boost files do not lift the LGPL of the others. Whether the LGPL asks anything of you, and what, depends on the case: running your own tests usually asks nothing; giving Catch3, or a work built with it, to others may call for things such as a notice, the source of Catch3 or a way to relink, depending on how Catch3 is linked and how the work is given. The license notes of the repository go through the cases. Catch3 is not an official Catch2 release and is not endorsed by Catch2's maintainers.",
+    "licenseText": "Files that come from Catch2 keep the Boost Software License 1.0; Catch3's own files, by Progmasoft and Canonique, are under the GNU LGPL, version 3 or later, from Catch3 0.5.0 on (earlier releases keep the MPL-2.0 with the Progmasoft Linking Exception). Catch3 as a whole is therefore not under the Boost license alone, and its Boost files do not lift the LGPL of the others. Whether the LGPL asks anything of you, and what, depends on the case: running your own tests usually asks nothing; giving Catch3, or a work built with it, to others may call for things such as a notice, the source of Catch3 or a way to relink, depending on how Catch3 is linked and how the work is given. The license notes of the repository go through the cases. Catch3 is not an official Catch2 release and is not endorsed by Catch2's maintainers.",
     "ctaTitle": "Start with Catch3",
     "ctaText": "Download the library, read how a Catch2 project moves over, and run your first property.",
     "releases": "All releases"
@@ -117,7 +117,7 @@
     }
   },
   "footer": {
-    "summary": "A C++17 test framework by Progmasoft.",
+    "summary": "A C++17 test framework by Canonique.",
     "project": "Project",
     "source": "Source",
     "issues": "Issues",
